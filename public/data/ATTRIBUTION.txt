@@ -1,0 +1,8 @@
+Derived teaching star maps (mansions.json): CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Positions and magnitudes: HYG Database v4.0, David Nash / Astronexus.
+https://github.com/astronexus/HYG-Database
+Chinese asterism membership, names and connecting lines: Stellarium Chinese sky culture, Karrie Berglund, Sun Shuwei, Stellarium contributors (text and lines CC BY-SA).
+https://github.com/Stellarium/stellarium-skycultures/tree/master/chinese
+Changes: principal stars selected (excluding Added stars); Roman numbers rendered in Chinese; gnomonic projection, north up/east left, each map independently scaled; connecting lines restricted to selected stars. HYG coordinates use the J2000 reference frame; these are not real-time horizon maps or a transcription of Dunhuang manuscript positions. Wings shows the 15 principal stars present in this source, not all 22 traditionally described stars.
+Editorial lessons and quizzes: 敦煌寻星记. Derived catalog and lines remain available under CC BY-SA 4.0.
