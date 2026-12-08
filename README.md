@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/logo.png" width="180" alt="敦煌寻星记 logo：星光、敦煌飘带与沙丘"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/yuema4/dunhuang-stargazer/main/docs/images/logo.png" width="180" alt="敦煌寻星记 logo：星光、敦煌飘带与沙丘"></p>
 
 # 敦煌寻星记 · Dunhuang Stargazer
 
@@ -29,7 +29,9 @@
 
 上方为项目 logo（AI 生成的品牌插画，并非科学星图）。下图为“古图寻踪”使用的敦煌星图北极区文物图像，**不是游戏界面截图**。
 
-<p align="center"><img src="public/dunhuang-polar.jpg" width="640" alt="游戏使用的敦煌星图北极区文物图像"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/yuema4/dunhuang-stargazer/main/docs/images/game-preview.png" width="900" alt="敦煌寻星记游戏界面预览"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/yuema4/dunhuang-stargazer/main/public/dunhuang-polar.jpg" width="640" alt="游戏使用的敦煌星图北极区文物图像"></p>
 
 图像来自 [NASA APOD · The Dunhuang Star Atlas（2009-06-19）](https://apod.nasa.gov/apod/ap090619.html)。署名：J.-M. Bonnet-Bidaud、F. Praderie、S. Whitfield；英国图书馆藏 Or.8210/S.3326。
 
@@ -67,6 +69,7 @@ pnpm build
 | `scripts/build-mansions.py` | 由外部星表重建教学数据，日常运行无需执行 |
 | `tests/game-flow.cjs` | 三十关流程和存档逻辑测试 |
 | `docs/images/logo.png` | 项目品牌配图 |
+| `docs/images/game-preview.png` | 在线游戏界面预览 |
 
 ## 教学范围与资料许可
 

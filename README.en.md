@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/images/logo.png" width="180" alt="Dunhuang Stargazer logo with stars, a flowing ribbon and dunes"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/yuema4/dunhuang-stargazer/main/docs/images/logo.png" width="180" alt="Dunhuang Stargazer logo with stars, a flowing ribbon and dunes"></p>
 
 # Dunhuang Stargazer · 敦煌寻星记
 
@@ -29,7 +29,9 @@ A Chinese-language educational browser game connecting traditional Chinese astro
 
 The image above is an AI-generated brand illustration, not an astronomical diagram. The image below is the historical polar-region atlas image used in the game’s atlas lesson; **it is not a gameplay screenshot**.
 
-<p align="center"><img src="public/dunhuang-polar.jpg" width="640" alt="Historical polar-region image from the Dunhuang star atlas used in the game"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/yuema4/dunhuang-stargazer/main/docs/images/game-preview.png" width="900" alt="Dunhuang Stargazer gameplay preview"></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/yuema4/dunhuang-stargazer/main/public/dunhuang-polar.jpg" width="640" alt="Historical polar-region image from the Dunhuang star atlas used in the game"></p>
 
 Source: [NASA APOD · The Dunhuang Star Atlas, June 19, 2009](https://apod.nasa.gov/apod/ap090619.html). Image credit: J.-M. Bonnet-Bidaud, F. Praderie, S. Whitfield. Manuscript: British Library, Or.8210/S.3326.
 
@@ -67,6 +69,7 @@ Built with React, TypeScript, vinext, and Tailwind CSS. The live game is hosted 
 | `scripts/build-mansions.py` | Rebuild teaching data from external catalogs; not needed for normal use |
 | `tests/game-flow.cjs` | Thirty-lesson flow and progress tests |
 | `docs/images/logo.png` | Project brand illustration |
+| `docs/images/game-preview.png` | Online gameplay preview |
 
 ## Educational scope and licensing
 
